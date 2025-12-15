@@ -1,0 +1,60 @@
+# ==================================
+# Geral: Arquivos temporários e de build
+# ==================================
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+
+# Pastas de cache e configurações temporárias
+.vs/
+.vscode/
+
+# Configurações de pacote NuGet e restauração
+packages/
+*.nupkg
+*.suo
+*.user
+*.bak
+*.log
+*.rpt
+*.ncb
+*.pdb
+*.sdf
+*.vssscc
+*.vshost.*
+project.lock.json
+project.assets.json
+
+# ==================================
+# Visual Studio / IDEs
+# ==================================
+# Arquivos de usuário do Visual Studio
+*.user
+*.userprefs
+
+# Arquivos de banco de dados local do Visual Studio (SQL Server Express)
+*.mdf
+*.ldf
+
+# Cache do Resharper ou Rider
+.idea/
+*.ReSharper*
+
+# ==================================
+# Docker (Artefatos de build)
+# ==================================
+# O .dockerignore é copiado para o contexto de build, mas não deve ir para o Git.
+# No entanto, vamos mantê-lo, pois é pequeno e importante para o deploy.
+
+# Arquivos criados durante o Docker build local, se não forem limpos
+# (Estes já estão no .dockerignore, mas é bom ter aqui)
+[Dd]ockerfile.bak
+
+# ==================================
+# Arquivos de Segurança e Credenciais (MUITO IMPORTANTE)
+# ==================================
+# Se você tiver um arquivo secreto (secrets.json) ou arquivos de ambiente
+appsettings.Development.json
+appsettings.Local.json
+*.secrets.json

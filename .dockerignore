@@ -1,0 +1,15 @@
+# Exclui pastas de build
+bin/
+obj/
+
+# Exclui o próprio Dockerfile e o .dockerignore para evitar loops
+Dockerfile
+.dockerignore
+
+# Exclui pacotes de cache do Visual Studio/Windows que causam o erro MSB4018
+.vs/
+.git/
+.gitignore
+
+# Exclui o projeto de testes explicitamente (agora que não estamos usando a SLN)
+TodoApp.Tests/
