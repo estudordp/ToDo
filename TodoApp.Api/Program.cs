@@ -23,13 +23,11 @@ builder.Services.AddDbContext<AppDbContext>(options =>
     options.UseSqlite(connection);
 });
 
-
 // ** 2. Configuração de Injeção de Dependência (Unit of Work e Services) **
 builder.Services.AddScoped<IUnitOfWork, UnitOfWork>();
 builder.Services.AddScoped<ITodoService, TodoService>();
 
 // ** 3. Configuração da API (Swagger/Minimal) **
-// Não precisamos de AddControllers()
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
